@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ინტერაქტიული მოგზაურობა საქართველოს ბუნებაში, ისტორიასა და ქალაქებში.">
+  <title>საქართველო — მოგზაურობა დროში და სივრცეში</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- GSAP და ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home">საქართველო<span>.</span></a>
+    <nav aria-label="მთავარი ნავიგაცია">
+      <a href="#gallery">აღმოაჩინე</a>
+      <a href="#history">ისტორია</a>
+      <a href="#map-section">რუკა</a>
+    </nav>
+    <span class="topbar-note">კავკასიის გული</span>
+  </header>
+
+  <main>
+    <section class="hero full-screen" id="home">
+      <div class="hero-image"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow hero-eyebrow">ერთი ქვეყანა · ათასი ამბავი</p>
+        <h1>აღმოაჩინე<br><em>საქართველო</em></h1>
+        <p class="hero-copy">მოგზაურობა მთებიდან უძველეს ქალაქებამდე — ისტორიით, ბუნებითა და ადამიანებით სავსე ქვეყანა.</p>
+        <a class="round-link" href="#gallery" aria-label="დაიწყე მოგზაურობა">↓</a>
+      </div>
+      <div class="hero-index">01 / 03</div>
+    </section>
+
+    <section class="intro full-screen" id="gallery">
+      <div class="section-heading">
+        <p class="eyebrow">01 — პეიზაჟები</p>
+        <h2>პატარა ქვეყანა,<br><em>დიდი სამყარო.</em></h2>
+        <p>შეცვალე ხედები და აღმოაჩინე საქართველოს განსხვავებული მხარეები.</p>
+      </div>
+      <div class="slideshow">
+        <div class="slide active" style="--slide-image:url('https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=2000&q=85')">
+          <div class="slide-caption"><span>01 / მთები</span><h3>ყაზბეგი</h3><p>კავკასიონის მწვერვალები და ღრუბლებში ჩაკარგული გზები.</p></div>
+        </div>
+        <div class="slide" style="--slide-image:url('https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=2000&q=85')">
+          <div class="slide-caption"><span>02 / სვანეთი</span><h3>უშგული</h3><p>ქვის კოშკები, უძველესი სოფლები და მთის სიჩუმე.</p></div>
+        </div>
+        <div class="slide" style="--slide-image:url('https://images.unsplash.com/photo-1603565816030-6b389eeb23cb?auto=format&fit=crop&w=2000&q=85')">
+          <div class="slide-caption"><span>03 / ქალაქი</span><h3>თბილისი</h3><p>აივნები, ძველი ქუჩები და ქალაქის განსაკუთრებული რიტმი.</p></div>
+        </div>
+        <div class="slide-controls">
+          <button class="slide-prev" aria-label="წინა ფოტო">←</button>
+          <span class="slide-count">01 <i>/</i> 03</span>
+          <button class="slide-next" aria-label="შემდეგი ფოტო">→</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="history full-screen" id="history">
+      <div class="history-sticky">
+        <div class="history-title">
+          <p class="eyebrow">02 — დროის ხაზი</p>
+          <h2>ისტორია,<br><em>რომელიც გრძელდება.</em></h2>
+          <p>რამდენიმე მნიშვნელოვანი ეპიზოდი საქართველოს მრავალსაუკუნოვანი წარსულიდან.</p>
+          <div class="history-progress"><span></span></div>
+          <small class="history-hint">ჩამოსქროლე დროის გასავლელად ↓</small>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-year">ძვ. წ. VI ს.</span>
+            <div class="timeline-dot"></div>
+            <div><h3>კოლხეთის სამეფო</h3><p>შავი ზღვის აღმოსავლეთ სანაპიროზე ჩამოყალიბებული უძველესი პოლიტიკური და კულტურული სივრცე, რომელიც არგონავტების მითსაც უკავშირდება.</p></div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-year">IV ს.</span>
+            <div class="timeline-dot"></div>
+            <div><h3>ქრისტიანობის მიღება</h3><p>ქართლი ქრისტიანობას სახელმწიფო რელიგიად იღებს. ეს მოვლენა ქვეყნის კულტურულ იდენტობაზე დიდ გავლენას ახდენს.</p></div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-year">XI–XII სს.</span>
+            <div class="timeline-dot"></div>
+            <div><h3>საქართველოს ოქროს ხანა</h3><p>დავით აღმაშენებლისა და თამარ მეფის ეპოქაში საქართველო ძლიერდება და კულტურის მნიშვნელოვანი ცენტრი ხდება.</p></div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-year">1918</span>
+            <div class="timeline-dot"></div>
+            <div><h3>დამოუკიდებლობის გამოცხადება</h3><p>26 მაისს საქართველოს დემოკრატიული რესპუბლიკა დამოუკიდებლობას აცხადებს.</p></div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-year">1991</span>
+            <div class="timeline-dot"></div>
+            <div><h3>დამოუკიდებლობის აღდგენა</h3><p>საქართველო სახელმწიფოებრივი დამოუკიდებლობის აღდგენას აცხადებს.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="map-section full-screen" id="map-section">
+      <div class="map-copy">
+        <p class="eyebrow">03 — ინტერაქტიული რუკა</p>
+        <h2>აირჩიე ადგილი.<br><em>დაიწყე მოგზაურობა.</em></h2>
+        <p>დააჭირე რუკაზე მონიშნულ წერტილს და გაიგე მეტი საქართველოს გამორჩეული ადგილების შესახებ.</p>
+        <div class="place-card" aria-live="polite">
+          <div class="place-photo" id="place-photo"></div>
+          <div class="place-info">
+            <span id="place-region">მთიანი რეგიონი</span>
+            <h3 id="place-name">ყაზბეგი</h3>
+            <p id="place-description">საქართველოს ერთ-ერთი ყველაზე შთამბეჭდავი მთიანი მხარე.</p>
+          </div>
+        </div>
+        <p class="map-tip">აირჩიე მარკერი რუკაზე <b>●</b></p>
+      </div>
+
+      <div class="map-wrap">
+        <div class="map-label">საქართველო · აირჩიე შენი შემდეგი გაჩერება</div>
+        <!-- სტილიზებული SVG რუკა; მარკერები მიახლოებითი მდებარეობებითაა განთავსებული -->
+        <svg class="georgia-map" viewBox="0 0 620 520" role="img" aria-label="საქართველოს სტილიზებული რუკა ადგილების მარკერებით">
+          <defs>
+            <linearGradient id="land" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#e7d6b9"/><stop offset="100%" stop-color="#b9a58a"/>
+            </linearGradient>
+            <filter id="map-shadow"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-opacity=".2"/></filter>
+          </defs>
+          <path class="map-land" filter="url(#map-shadow)" d="M82 180 L110 153 133 160 154 126 180 139 198 113 227 126 247 99 275 111 298 88 325 105 348 91 372 112 402 100 422 126 451 122 466 150 493 153 506 179 532 190 514 214 535 239 510 255 519 282 492 293 480 324 452 318 430 345 403 331 379 358 352 345 326 368 300 352 275 377 249 356 221 369 196 343 170 351 151 326 123 327 114 301 88 292 100 265 75 245 95 220 73 201Z"/>
+          <path class="map-ridge" d="M120 196 Q190 140 250 170 T390 160 T500 190 M130 260 Q230 220 310 250 T480 250 M170 315 Q260 280 350 300 T455 300"/>
+          <text x="300" y="430" class="map-country">საქართველო</text>
+          <text x="34" y="115" class="map-sea">შავი ზღვა</text>
+          <g class="map-markers">
+            <button-marker data-place="tbilisi" cx="355" cy="270" label="თბილისი"/>
+            <button-marker data-place="kazbegi" cx="360" cy="160" label="ყაზბეგი"/>
+            <button-marker data-place="mestia" cx="190" cy="185" label="მესტია"/>
+            <button-marker data-place="batumi" cx="105" cy="315" label="ბათუმი"/>
+            <button-marker data-place="signagi" cx="445" cy="250" label="სიღნაღი"/>
+            <button-marker data-place="mtskheta" cx="335" cy="245" label="მცხეთა"/>
+          </g>
+        </svg>
+        <div class="map-legend"><span></span> საინტერესო ადგილები</div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p class="eyebrow">მოგზაურობის დასასრული</p>
+      <h2>საქართველო გელოდება.</h2>
+      <a href="#home">თავში დაბრუნება ↑</a>
+      <small>სასწავლო პროექტი · HTML, CSS, Vanilla JS & GSAP</small>
+    </footer>
+  </main>
+</body>
+</html>
